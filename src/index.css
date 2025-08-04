@@ -1,0 +1,53 @@
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.light {
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  color: #1a1a1a;
+}
+
+.light .toggle-btn {
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  color: #000;
+}
+
+
+.dark {
+  background: radial-gradient(circle at top left, #0f0f0f, #1a1a1a);
+  color: #f1f1f1;
+}
+
+.dark .toggle-btn {
+  background: linear-gradient(to right, #636363, #a2ab58);
+  color: #fff;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  transition: all 0.3s ease-in-out;
+}
+
+
+.toggle-btn {
+  margin-top: 20px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+}
